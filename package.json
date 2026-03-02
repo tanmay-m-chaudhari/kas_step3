@@ -1,0 +1,11 @@
+{
+  "name": "orders-service",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "mysql": "^2.18.1",
+    "express": "^4.18.2"
+  }
+}
